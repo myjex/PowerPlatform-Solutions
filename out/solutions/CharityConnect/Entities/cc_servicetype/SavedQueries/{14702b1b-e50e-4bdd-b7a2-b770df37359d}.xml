@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{14702b1b-e50e-4bdd-b7a2-b770df37359d}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cc_servicename" select="1" icon="1" preview="1">
+        <row name="result" id="cc_servicetypeid">
+          <cell name="cc_servicename" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cc_servicetype">
+          <attribute name="cc_servicetypeid" />
+          <attribute name="cc_servicename" />
+          <attribute name="createdon" />
+          <order attribute="cc_servicename" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Service Types" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

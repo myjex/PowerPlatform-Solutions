@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{4d1919e4-6b9f-4a3a-826b-1b9632d3a95e}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cc_reporttitle" select="1" icon="1" preview="1">
+        <row name="result" id="cc_funderreportid">
+          <cell name="cc_reporttitle" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cc_funderreport">
+          <attribute name="cc_funderreportid" />
+          <attribute name="cc_reporttitle" />
+          <attribute name="createdon" />
+          <order attribute="cc_reporttitle" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Funder Reports" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>
