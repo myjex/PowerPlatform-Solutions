@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       solution_name:
-        description: 'CharityConnectCaseManagement'
+        description: 'CharityConnect'
         required: true
-        default: 'CharityConnectCaseManagement'
+        default: 'CharityConnect'
 
 permissions:
   contents: write
