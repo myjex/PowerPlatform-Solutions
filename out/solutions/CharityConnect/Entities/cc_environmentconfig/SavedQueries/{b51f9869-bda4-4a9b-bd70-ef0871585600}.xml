@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>1</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{b51f9869-bda4-4a9b-bd70-ef0871585600}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cc_configkey" select="1" icon="1" preview="1">
+        <row name="result" id="cc_environmentconfigid">
+          <cell name="cc_configkey" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>4</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cc_environmentconfig">
+          <attribute name="cc_environmentconfigid" />
+          <attribute name="cc_configkey" />
+          <attribute name="createdon" />
+          <order attribute="cc_configkey" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <filter type="or" isquickfindfields="1">
+            <condition attribute="cc_configkey" operator="like" value="{0}" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Quick Find Active Environment Configs" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

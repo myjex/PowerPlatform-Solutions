@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModuleSiteMap xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <SiteMapUniqueName>cc_CharityConnectSiteMap</SiteMapUniqueName>
+  <EnableCollapsibleGroups>False</EnableCollapsibleGroups>
+  <ShowHome>True</ShowHome>
+  <ShowPinned>True</ShowPinned>
+  <ShowRecents>True</ShowRecents>
+  <SiteMap>
+    <Area Id="CaseManagement" Title="Case Management" ShowGroups="true" Icon="/_imgs/svg_icons/Case_24x24.svg">
+      <Group Id="CasesGroup" Title="Cases">
+        <SubArea Id="nav_cc_case" Entity="cc_case" Title="Cases" />
+        <SubArea Id="nav_cc_referral" Entity="cc_referral" Title="Referrals" />
+      </Group>
+      <Group Id="CaseActivitiesGroup" Title="Case Activities">
+        <SubArea Id="nav_cc_casenote" Entity="cc_casenote" Title="Case Notes" />
+        <SubArea Id="nav_cc_communication" Entity="cc_communication" Title="Communications" />
+        <SubArea Id="nav_cc_document" Entity="cc_document" Title="Documents" />
+      </Group>
+    </Area>
+    <Area Id="People" Title="People" ShowGroups="true" Icon="/_imgs/svg_icons/Contact_24x24.svg">
+      <Group Id="ClientsGroup" Title="Clients">
+        <SubArea Id="nav_contact" Entity="contact" Title="Clients (Contacts)" />
+        <SubArea Id="nav_cc_consentrecord" Entity="cc_consentrecord" Title="Consent Records" />
+      </Group>
+      <Group Id="OutcomesGroup" Title="Outcomes">
+        <SubArea Id="nav_cc_outcomerecord" Entity="cc_outcomerecord" Title="Outcome Records" />
+      </Group>
+    </Area>
+    <Area Id="Volunteering" Title="Volunteering" ShowGroups="true" Icon="/_imgs/svg_icons/Appointment_24x24.svg">
+      <Group Id="VolunteerGroup" Title="Volunteers">
+        <SubArea Id="nav_cc_volunteer" Entity="cc_volunteer" Title="Volunteers" />
+        <SubArea Id="nav_cc_volunteerrota" Entity="cc_volunteerrota" Title="Volunteer Rota" />
+      </Group>
+    </Area>
+    <Area Id="Funding" Title="Funding" ShowGroups="true" Icon="/_imgs/svg_icons/Revenue_24x24.svg">
+      <Group Id="FundingGroup" Title="Funders">
+        <SubArea Id="nav_cc_funder" Entity="cc_funder" Title="Funders" />
+        <SubArea Id="nav_cc_funderreport" Entity="cc_funderreport" Title="Funder Reports" />
+      </Group>
+    </Area>
+    <Area Id="ReferenceData" Title="Reference Data" ShowGroups="true" Icon="/_imgs/svg_icons/Settings_24x24.svg">
+      <Group Id="ReferenceGroup" Title="Reference">
+        <SubArea Id="nav_cc_servicetype" Entity="cc_servicetype" Title="Service Types" />
+        <SubArea Id="nav_account" Entity="account" Title="Organisations" />
+      </Group>
+      <Group Id="AdminGroup" Title="Administration">
+        <SubArea Id="nav_cc_environmentconfig" Entity="cc_environmentconfig" Title="Environment Config" />
+        <SubArea Id="nav_cc_flowrunlog" Entity="cc_flowrunlog" Title="Flow Run Logs" />
+      </Group>
+    </Area>
+  </SiteMap>
+  <LocalizedNames>
+    <LocalizedName description="CharityConnect SiteMap" languagecode="1033" />
+  </LocalizedNames>
+</AppModuleSiteMap>

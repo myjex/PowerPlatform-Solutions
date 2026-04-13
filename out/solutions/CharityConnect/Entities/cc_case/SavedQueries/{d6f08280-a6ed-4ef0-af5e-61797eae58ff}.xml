@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>0</isdefault>
+    <savedqueryid>{d6f08280-a6ed-4ef0-af5e-61797eae58ff}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="cc_casetitle" select="1" icon="1" preview="1">
+        <row name="result" id="cc_caseid">
+          <cell name="cc_casetitle" width="300" />
+          <cell name="createdon" width="125" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="cc_case">
+          <attribute name="cc_caseid" />
+          <attribute name="cc_casetitle" />
+          <attribute name="createdon" />
+          <order attribute="cc_casetitle" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="1" />
+          </filter>
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>1.0.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Inactive Cases" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

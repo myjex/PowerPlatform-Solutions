@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<AppModule>
+  <UniqueName>cc_CharityConnect</UniqueName>
+  <IntroducedVersion>1.0.0.1</IntroducedVersion>
+  <WebResourceId>953b9fac-1e5e-e611-80d6-00155ded156f</WebResourceId>
+  <OptimizedFor></OptimizedFor>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+  <FormFactor>1</FormFactor>
+  <ClientType>4</ClientType>
+  <NavigationType>0</NavigationType>
+  <AppModuleComponents>
+    <AppModuleComponent type="1" schemaName="account" />
+    <AppModuleComponent type="1" schemaName="cc_case" />
+    <AppModuleComponent type="1" schemaName="cc_casenote" />
+    <AppModuleComponent type="1" schemaName="cc_communication" />
+    <AppModuleComponent type="1" schemaName="cc_consentrecord" />
+    <AppModuleComponent type="1" schemaName="cc_document" />
+    <AppModuleComponent type="1" schemaName="cc_environmentconfig" />
+    <AppModuleComponent type="1" schemaName="cc_flowrunlog" />
+    <AppModuleComponent type="1" schemaName="cc_funder" />
+    <AppModuleComponent type="1" schemaName="cc_funderreport" />
+    <AppModuleComponent type="1" schemaName="cc_outcomerecord" />
+    <AppModuleComponent type="1" schemaName="cc_referral" />
+    <AppModuleComponent type="1" schemaName="cc_servicetype" />
+    <AppModuleComponent type="1" schemaName="cc_volunteer" />
+    <AppModuleComponent type="1" schemaName="cc_volunteerrota" />
+    <AppModuleComponent type="1" schemaName="contact" />
+    <AppModuleComponent type="62" schemaName="cc_CharityConnect" />
+  </AppModuleComponents>
+  <AppModuleRoleMaps>
+    <Role id="{627090ff-40a3-4053-8790-584edc5be201}" />
+    <Role id="{119f245c-3cc8-4b62-b31c-d1a046ced15d}" />
+  </AppModuleRoleMaps>
+  <LocalizedNames>
+    <LocalizedName description="Charity Connect" languagecode="1033" />
+  </LocalizedNames>
+  <Descriptions>
+    <Description description="Case management platform for UK charities" languagecode="1033" />
+  </Descriptions>
+  <appsettings>
+    <appsetting settingdefinitionid.uniquename="AppChannel">
+      <iscustomizable>1</iscustomizable>
+      <value>1</value>
+    </appsetting>
+  </appsettings>
+</AppModule>

@@ -1,0 +1,154 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml version="9.2.26034.167" SolutionPackageVersion="9.2" languagecode="1033" generatedBy="CrmLive" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26034.167" OrganizationSchemaType="Standard" CRMServerServiceabilityVersion="9.2.26034.00167">
+  <SolutionManifest>
+    <UniqueName>CharityConnect</UniqueName>
+    <LocalizedNames>
+      <LocalizedName description="CharityConnect Case Management" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="CharityConnect - Case Management Platform for UK Charities" languagecode="1033" />
+    </Descriptions>
+    <Version>1.0.0.1</Version>
+    <Managed>0</Managed>
+    <Publisher>
+      <UniqueName>LeeChamberlain</UniqueName>
+      <LocalizedNames>
+        <LocalizedName description="Lee Chamberlain" languagecode="1033" />
+      </LocalizedNames>
+      <Descriptions>
+        <Description description="CharityConnect Publisher" languagecode="1033" />
+      </Descriptions>
+      <EMailAddress>lee@charityconnect.co.uk</EMailAddress>
+      <SupportingWebsiteUrl>https://charityconnect.co.uk</SupportingWebsiteUrl>
+      <CustomizationPrefix>cc</CustomizationPrefix>
+      <CustomizationOptionValuePrefix>10000</CustomizationOptionValuePrefix>
+      <Addresses>
+        <Address>
+          <AddressNumber>1</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+        <Address>
+          <AddressNumber>2</AddressNumber>
+          <AddressTypeCode>1</AddressTypeCode>
+          <City xsi:nil="true"></City>
+          <County xsi:nil="true"></County>
+          <Country xsi:nil="true"></Country>
+          <Fax xsi:nil="true"></Fax>
+          <FreightTermsCode xsi:nil="true"></FreightTermsCode>
+          <ImportSequenceNumber xsi:nil="true"></ImportSequenceNumber>
+          <Latitude xsi:nil="true"></Latitude>
+          <Line1 xsi:nil="true"></Line1>
+          <Line2 xsi:nil="true"></Line2>
+          <Line3 xsi:nil="true"></Line3>
+          <Longitude xsi:nil="true"></Longitude>
+          <Name xsi:nil="true"></Name>
+          <PostalCode xsi:nil="true"></PostalCode>
+          <PostOfficeBox xsi:nil="true"></PostOfficeBox>
+          <PrimaryContactName xsi:nil="true"></PrimaryContactName>
+          <ShippingMethodCode>1</ShippingMethodCode>
+          <StateOrProvince xsi:nil="true"></StateOrProvince>
+          <Telephone1 xsi:nil="true"></Telephone1>
+          <Telephone2 xsi:nil="true"></Telephone2>
+          <Telephone3 xsi:nil="true"></Telephone3>
+          <TimeZoneRuleVersionNumber xsi:nil="true"></TimeZoneRuleVersionNumber>
+          <UPSZone xsi:nil="true"></UPSZone>
+          <UTCOffset xsi:nil="true"></UTCOffset>
+          <UTCConversionTimeZoneCode xsi:nil="true"></UTCConversionTimeZoneCode>
+        </Address>
+      </Addresses>
+    </Publisher>
+    <RootComponents>
+      <RootComponent type="1" schemaName="account" behavior="1" />
+      <RootComponent type="1" schemaName="cc_case" behavior="0" />
+      <RootComponent type="1" schemaName="cc_casenote" behavior="0" />
+      <RootComponent type="1" schemaName="cc_communication" behavior="0" />
+      <RootComponent type="1" schemaName="cc_consentrecord" behavior="0" />
+      <RootComponent type="1" schemaName="cc_document" behavior="0" />
+      <RootComponent type="1" schemaName="cc_environmentconfig" behavior="0" />
+      <RootComponent type="1" schemaName="cc_flowrunlog" behavior="0" />
+      <RootComponent type="1" schemaName="cc_funder" behavior="0" />
+      <RootComponent type="1" schemaName="cc_funderreport" behavior="0" />
+      <RootComponent type="1" schemaName="cc_outcomerecord" behavior="0" />
+      <RootComponent type="1" schemaName="cc_referral" behavior="0" />
+      <RootComponent type="1" schemaName="cc_servicetype" behavior="0" />
+      <RootComponent type="1" schemaName="cc_volunteer" behavior="0" />
+      <RootComponent type="1" schemaName="cc_volunteerrota" behavior="0" />
+      <RootComponent type="1" schemaName="contact" behavior="1" />
+      <RootComponent type="1" schemaName="systemuser" behavior="1" />
+      <RootComponent type="62" schemaName="cc_CharityConnect" behavior="0" />
+      <RootComponent type="62" schemaName="cc_CharityConnectSiteMap" behavior="0" />
+      <RootComponent type="80" schemaName="cc_CharityConnect" behavior="0" />
+      <RootComponent type="9" schemaName="cc_casepriority" behavior="0" />
+      <RootComponent type="9" schemaName="cc_casestatus" behavior="0" />
+      <RootComponent type="9" schemaName="cc_casetype" behavior="0" />
+      <RootComponent type="9" schemaName="cc_closereason" behavior="0" />
+      <RootComponent type="9" schemaName="cc_communicationchannel" behavior="0" />
+      <RootComponent type="9" schemaName="cc_communicationdirection" behavior="0" />
+      <RootComponent type="9" schemaName="cc_consenttype" behavior="0" />
+      <RootComponent type="9" schemaName="cc_contactstatus" behavior="0" />
+      <RootComponent type="9" schemaName="cc_dbsstatus" behavior="0" />
+      <RootComponent type="9" schemaName="cc_documenttype" behavior="0" />
+      <RootComponent type="9" schemaName="cc_flowrunstatus" behavior="0" />
+      <RootComponent type="9" schemaName="cc_funderreportstatus" behavior="0" />
+      <RootComponent type="9" schemaName="cc_measuretype" behavior="0" />
+      <RootComponent type="9" schemaName="cc_notetype" behavior="0" />
+      <RootComponent type="9" schemaName="cc_organisationtype" behavior="0" />
+      <RootComponent type="9" schemaName="cc_referralsource" behavior="0" />
+      <RootComponent type="9" schemaName="cc_referralstatus" behavior="0" />
+      <RootComponent type="9" schemaName="cc_referraltype" behavior="0" />
+      <RootComponent type="9" schemaName="cc_reportfrequency" behavior="0" />
+      <RootComponent type="9" schemaName="cc_rotastatus" behavior="0" />
+      <RootComponent type="9" schemaName="cc_urgency" behavior="0" />
+    </RootComponents>
+    <MissingDependencies>
+      <MissingDependency>
+        <Required type="1" schemaName="account" displayName="Account" parentSchemaName="" solution="System (5.0)" />
+        <Dependent type="1" schemaName="account" displayName="Account" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="contact" displayName="Contact" parentSchemaName="" solution="msdynce_PortalPrivacyExtensions (9.2.10.0)" />
+        <Dependent type="1" schemaName="contact" displayName="Contact" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="1" schemaName="systemuser" displayName="SystemUser" parentSchemaName="" solution="msdyn_PowerAdminSettingsEmail (1.1.1.3109)" />
+        <Dependent type="1" schemaName="systemuser" displayName="SystemUser" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="61" schemaName="msdyn_/Images/AppModule_Default_Icon.png" displayName="msdyn_/Images/AppModule_Default_Icon.png" solution="AppModuleWebResources (2.5)">
+          <package appName="AppModule Web Resources Package" version="2.5">AppModuleWebResources (2.5)</package>
+        </Required>
+        <Dependent type="80" schemaName="cc_CharityConnect" displayName="Charity Connect" />
+      </MissingDependency>
+      <MissingDependency>
+        <Required type="SettingDefinition" displayName="AppChannel" solution="msdyn_AppFrameworkInfraExtensions (1.0.0.16)" id.uniquename="AppChannel">
+          <package appName="PowerAppsAppFramework Package" version="1.0.0.25">PowerAppsAppFramework_Anchor (1.0.0.25)</package>
+        </Required>
+        <Dependent type="AppSetting" displayName="parentappmoduleid.uniquename=cc_CharityConnect,settingdefinitionid.uniquename=AppChannel" id.parentappmoduleid.uniquename="cc_CharityConnect" id.settingdefinitionid.uniquename="AppChannel" />
+      </MissingDependency>
+    </MissingDependencies>
+  </SolutionManifest>
+</ImportExportXml>
